@@ -18,7 +18,7 @@ O MonitoriaCIC é um projeto de disciplina e, portanto, possui uma equipe de des
 - Bernardo Costa Nascimento
 - Gabriel Campos Albino
 - Gustavo da Silva Câmara
-- João    ...
+- João Marcos Schmaltz Duda
 
 Além dos alunos diretamente envolvidos, ainda há o suporte do monitor Rafael Fazzolino e da professora Dra. Genaína Nunes Rodrigues.
 
