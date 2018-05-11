@@ -4,9 +4,9 @@
 
     1.2. [Arquitetura do Projeto](https://github.com/EngSwCIC/monitoriaCIC/wiki/Arquitetura-do-Projeto)
 
-    1.3. [Política de Branch](https://github.com/EngSwCIC/monitoriaCIC/wiki/Pol%C3%ADtica-de-Branch)
+    1.3. [Regras de Negócio](https://github.com/EngSwCIC/monitoriaCIC/wiki/Regras-de-Neg%C3%B3cio)
 
-    1.4. [Regras de Negócio](https://github.com/EngSwCIC/monitoriaCIC/wiki/Regras-de-Neg%C3%B3cio)
+    1.4. [Política de Branch](https://github.com/EngSwCIC/monitoriaCIC/wiki/Pol%C3%ADtica-de-Branch)
 
 2. Sprints
 
