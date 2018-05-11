@@ -8,4 +8,4 @@
 
 2. Sprints
 
-    2.1 [Sprint #1](https://github.com/EngSwCIC/monitoriaCIC/wiki/Sprint-%231)
+    2.1. [Sprint #1](https://github.com/EngSwCIC/monitoriaCIC/wiki/Sprint-%231)
