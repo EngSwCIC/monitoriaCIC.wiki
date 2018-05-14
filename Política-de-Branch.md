@@ -1,18 +1,41 @@
 Em Desenvolvimento...
 
-o Git Flow estabelece algumas regras de nomenclaturas para tipos de branches enquanto, ao mesmo tempo, define o que cada tipo de branch faz.
+# Política de _Branching_
+
+A política de _branching_ adotada neste projeto é o já bem conceituado GitFlow, criado por Vincent Driessen. 
+Esta escolha foi feita tendo em vista as principais necessidades para este projeto, que são bem atendidas por este modelo de _branching_, como desenvolvimento paralelo de Features (Issues), Versões bem definidas do projeto (Sprints) e a capacidade de identificar e corrigir bugs rapidamente para próximas versões do projeto.
+
+## GitFlow  
+
+Neste projeto adotaremos a divisão padrão de _branching_ recomendada para o uso do GitFlow, isto é, vamos utilizar 5 tipos de _branches_ ao longo do projeto:
 
 
-Branch master - É a branch que contém código em nível de produção, ou seja, o código mais maduro existente na sua aplicação. Todo o código novo produzido eventualmente é juntado com a branch master, em algum momento do desenvolvimento;
+* ### **Branch master** 
+ Será a _branch_ que contém o código em nível de produção, ou seja, o código da Sprint mais recente existente no projeto. Todo o código novo produzido eventualmente será juntado com esta.
 
-Branch develop - É a branch que contém código em nível preparatório para o próximo deploy. Ou seja, quando features são terminadas, elas são juntadas com a branch develop, testadas (em conjunto, no caso de mais de uma feature), e somente depois as atualizações da branch develop passam por mais um processo para então ser juntadas com a branch master;
+* ### **Branch develop**
+ É a _branch_ que contém código em nível preparatório para a próxima entrega de Sprint. Ou seja, quando features são terminadas, elas são juntadas a esta _branch_, testadas, e somente depois a versão mais recente desta é adicionada a uma nova _branch_ release para então ser juntadas com a _branch_ master, como explicado abaixo. Além disso, esta é a _branch_ principal de onde todos os pulls serão realizados.
 
-Branches feature/* - São branches no qual são desenvolvidos recursos novos para o projeto em questão. Essas branches tem por convenção nome começando com feature/ (exemplo: feature/new-layout) e são criadas a partir da branch develop (pois um recurso pode depender diretamente de outro recurso em algumas situações), e, ao final, são juntadas com a branch develop;
+* ### **Branches feature/**
+ São _branches_ nas quais serão desenvolvidos e implementados novos recursos (Stories/Issues). Essas _branches_ têm o nome começando com feature/* (exemplo: feature/login) e são criadas a partir da _branch_ develop. Ao término do desenvolvimento da feature em questão, esta _branch_ será mesclada com a develop e em seguida apagada. 
 
-Branches hotfix/* - São branches no qual são realizadas correções de bugs críticos encontrados em ambiente de produção, e que por isso são criadas a partir da branch master, e são juntadas diretamente com a branch master e com a branch develop (pois os próximos deploys também devem receber correções de bugs críticos, certo?). Por convenção, essas branches tem o nome começando com hotfix/ e terminando com o próximo sub-número de versão (exemplo: hotfix/2.31.1), normalmente seguindo as regras de algum padrão de versionamento, como o padrão do versionamento semântico, que abordei neste post;
+* ### **Branches hotfix/**
+ São _branches_ nas quais são realizadas correções de bugs críticos encontrados no código em nível de produção, e que por isso são criadas a partir da _branch_ master, e após correções são juntadas diretamente com a _branch_ master, para que a versão atual seja corrigida, e com a _branch_ develop, para que essa correção persista para as próximas versões. Essas _branches_ têm o nome começando com hotfix/ e terminando com o próximo sub-número de versão (exemplo: hotfix/2.31.1); Vide nomenclatura de versionamento, abaixo.
 
-Branches release/* - São branches com um nível de confiança maior do que a branch develop, e que se encontram em nível de preparação para ser juntada com a branch master e com a branch develop (para caso tenha ocorrido alguma correção de bug na branch release/* em questão). Note que, nessas branches, bugs encontrados durante os testes das features que vão para produção podem ser corrigidos mais tranquilamente, antes de irem efetivamente para produção. Por convenção, essas branches tem o nome começando com release/ e terminando com o número da próxima versão do software (seguindo o exemplo do hotfix, dado acima, seria algo como release/2.32.0), normalmente seguindo as regras do versionamento semântico, como falado acima;
+* ### **Branches release/**
+ São _branches_ com um nível de confiança maior do que a _branch_ develop e a última chance de identificar e corrigir algum bug antes de nível de produção. Estas se encontram em nível de preparação para ser juntada com a _branch_ master e com a _branch_ develop (para caso tenha ocorrido alguma correção de bug na branch release/* em questão). Essas _branches_ têm o nome começando com release/ e terminando com o número da próxima versão do software (seguindo o exemplo do hotfix, dado acima, seria algo como release/2.32.0).
 
-Nomenclatura de versionamento: "Versão X.Y.Z", onde X,Y e Z são números positivos representando, respectivamente: Projeto, Sprint, Bugfix. Ou seja, esta primeira versão do minitoriaCIC, sprint 5, correção do segundo bug achado ficaria: "Versão 1.5.2
+
+***
+
+
+### **Nomenclatura de versionamento**
+"Versão X.Y.Z", onde X,Y e Z são números positivos representando, respectivamente: Projeto, Sprint, Bugfix. Ou seja, esta primeira versão do monitoriaCIC, sprint 5, correção do segundo bug achado ficaria: "Versão 1.5.2"
+
+
+***
+
+
+## Workchart
 
 ![Git-Flow-Workchart](https://jeffkreeftmeijer.com/git-flow/git-flow.png)
