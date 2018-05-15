@@ -7,9 +7,9 @@
 - Pontos planejados: 22pts
 
 ## 2. Papéis
-- Scrum master:
-- Product Owner:
-- Dev Team: 
+- Scrum master: @JomaSnow
+- Product Owner: @bernas1104
+- Dev Team: @gitgut e @Gagocampos
 
 ## 3. Duplas de pareamento
 Como a equipe tem tamanho muito reduzido, o _pair-programming_ não deve ser implementado.
