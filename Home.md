@@ -11,4 +11,4 @@ No MonitoriaCIC os usuários podem*:
 - Cadastrar seus dados bancários para monitoria remunerada;
 
 
-* Com o decorrer do desenvolvimento, novas funcionalidades podem aparecer.
+*Com o decorrer do desenvolvimento, novas funcionalidades podem aparecer.
