@@ -2,12 +2,11 @@
 ### 1.1. Descrição
 O MonitoriaCIC é um projeto desenvolvido para a disciplina de Engenharia de Software (2018/1). O sistema serve para automatizar as inscrições e seleções de monitores para as disciplinas do depertamento de Ciência da Computação da Universidade de Brasília - podendo, eventualmente, ser extendido para outros departamentos da UnB. No sistema é possível se cadastrar ou ser cadastrado, adicionar vagas de monitoria para uma determinada disciplina, se inscrever para monitoria - remunerada ou não - em uma determinada disciplina, etc*.
 
-### 1.2. Objetivos
+### 1.2. Objetivos*
 - Automatizar a inscrição dos alunos para postos de monitoria;
 - Automatizar a seleção dos monitores para as disciplinas do departamento de Ciência da Computação;
 - Criar um canal de comunicação direto entre alunos e monitores;
 - Extender o sistema para outros departamentos da Universidade de Brasília;
-- etc*
 
 ### 1.3. Contexto
 O processo de inscrição de monitores na Universidade de Brasília atualmente é todo manual: o aluno deve se dirigir a secrataria do curso, preencher um formulário de inscrição, o formulário é processado e enviado ao professor da disciplina, o professor deve analisar os inscritos - verificando se os mesmos atendem aos requisitos -, e ao final deve escolher o(s) monitor(es).
