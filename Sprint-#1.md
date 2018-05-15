@@ -4,7 +4,7 @@
 - Número da Sprint: 1
 - Data de início: 05 de maio de 2018
 - Data de conclusão: 23 de maio de 2018
-- Pontos planejados: 22pts
+- Pontos planejados: 23pts
 
 ## 2. Papéis
 - Scrum master: @JomaSnow
@@ -30,13 +30,14 @@ N/A
 3. Pesquisa: Política de Branch (1pts)
 4. Wiki: Política de Branch (1pts)
 5. Wiki: Arquitetura do Projeto (2pts)
-6. Instalação do Ambiente (1pts)
-7. Pull do Ambiente - Gustavo (1pts)
-8. Pull do Ambiente - Gabriel (1pts)
-9. Pull do Ambiente - João (1pts)
-10. Estudar a Gem 'Devise' (1pts)
-11. Instalar o banco de dados (3pts)
-12. Criar página inicial (1pts)
-13. Feature: Registar aluno (2pts)
-14. Feature: Login de usuário (3pts)
-15. Feature: Logout de usuário (2pts)
+6. Wiki: Regras de Negócio (1pts)
+7. Instalação do Ambiente (1pts)
+8. Pull do Ambiente - Gustavo (1pts)
+9. Pull do Ambiente - Gabriel (1pts)
+10. Pull do Ambiente - João (1pts)
+11. Estudar a Gem 'Devise' (1pts)
+12. Instalar o banco de dados (3pts)
+13. Criar página inicial (1pts)
+14. Feature: Registar aluno (2pts)
+15. Feature: Login de usuário (3pts)
+16. Feature: Logout de usuário (2pts)
