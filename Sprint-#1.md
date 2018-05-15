@@ -4,7 +4,7 @@
 - Número da Sprint: 1
 - Data de início: 05 de maio de 2018
 - Data de conclusão: 23 de maio de 2018
-- Pontos planejados: ...
+- Pontos planejados: 22pts
 
 ## 2. Papéis
 - Scrum master:
@@ -22,7 +22,7 @@ Além dos aspectos mais práticos, foi criada uma _issue_ para pesquisa e decis�
 Por fim, foram definidos os papeis de cada um dos membros para essa sprint.
 
 ## 5. Mudanças
-
+N/A
 
 ## 6. Backlog
 1. Criação do documento 'Visão Geral' na Wiki (1pts)
