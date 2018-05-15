@@ -9,5 +9,6 @@
     1.4. [Política de Branch](https://github.com/EngSwCIC/monitoriaCIC/wiki/Pol%C3%ADtica-de-Branch)
 
 2. Sprints
-
-    2.1. [Sprint #1](https://github.com/EngSwCIC/monitoriaCIC/wiki/Sprint-%231)
+    2.1. Sprint #1
+         2.1.1. [Planejamento](https://github.com/EngSwCIC/monitoriaCIC/wiki/Sprint-%231)
+         2.1.2. [Resultado](#)
