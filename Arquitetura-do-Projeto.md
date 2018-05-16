@@ -43,10 +43,10 @@ O Rack é outro componente que completa a comunicação entre o cliente e a apli
 É um conjunto de ferramentas _open source_ para o desenvolvimento com HTML, CSS e JS. Auxilia na criação rápida de protótipos, ou para criação de aplicações com sistemas de _grid_ responsivos, componentes pré montados, e poderosos plugins construídos em jQuery.
 
 ## 3. Requisitos e Restrições Arquiteturais
-*Linguagem*    |    Ruby  2.4.1
+**Linguagem**    |    Ruby  2.4.1
 
-*Framework*    |    Rails 2.5.2
+**Framework**    |    Rails 2.5.2
 
-*Plataforma*   |    Web - Navegadores como Chrome, Firefox e Safari
+**Plataforma**   |    Web - Navegadores como Chrome, Firefox e Safari
 
-*Segurança*    |    O sistema terá informações pessoais dos alunos e professores registrados no sistema que só poderão ser vistas pelos usuários e administradores do sistema. Ou somente pelos usuários.
+**Segurança**    |    O sistema terá informações pessoais dos alunos e professores registrados no sistema que só poderão ser vistas pelos usuários e administradores do sistema. Ou somente pelos usuários.
