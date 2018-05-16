@@ -17,7 +17,13 @@ Enquanto _framework_, Rails possui alguns pilares fundamentais que o tornam uma 
 3. Omakase - É um pilar semelhante ao 'Convenção sobre Configuração', porém em um nível mais alto. Enquanto _CsC_ se preocupa em como utilizar, da melhor maneira possível, _frameworks_ individuais, _omakase_ se preocupa com quais _frameworks_ e como eles se encaixam. Para alcançar os melhores resultados, Rails decidiu diminuir o privilégio de escolha do programador, para obter um ainda maior: apenas os melhores _frameworks_. Isso acontece por ter várias pessoas utilizando os mesmos _frameworks_ - o que gera um compartilhamento de experiências, favorecendo o ensino e aprendizado -, pessoas estão aperfeiçoando os mesmos _frameworks_.
 
 #### 2.1.1. MVC
-N/A
+Para usar o Rails, é necessário entender o _design pattern_ MVC (Model-View-Controller).
+
+1. A camada _Model_ representa o modelo de domínio e encapsula a lógica de negócio que é específica da aplicação. Em Rails, classes de _Model_ suportadas por banco de dados são derivadas do _ActiveRecord::Base_. O _Active Record_ permite você representar os dados das linhas do banco de dados como objetos e melhora-los com métodos da camada de negócio.
+
+2. A camada _Controller_ é responsável por tratar as requisições HTTP que chegam e prover uma resposta adequada. Normalmente isso significa retornar HTML, mas os controladores do Rails também pode gerar XML, JSON, PDFs, _mobile-specific views_, e mais. Controladores carregam e manipulam modelos, e renderizam _view templates_ para gerar a resposta HTTP apropriada.
+
+3. A camada _View_ é composta de "_templates_" que são responsáveis por prover a representação adequada dos recursos da aplicação. _Templates_ podem vir em vários formatos, mas a maioria são HTML com código Ruby embutido (arquivos HAML). São tipicamente renderizados para gerar uma resposta do controlador, ou para gerar o corpo de um email.
 
 #### 2.1.2. Caddy
 N/A
