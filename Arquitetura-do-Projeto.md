@@ -4,8 +4,6 @@ Este documento tem por objetivo, apresentar uma visão geral da arquitetura que 
 ## 2. Representação da Arquitetura
 ![Arquitetura do Projeto](https://preview.ibb.co/dObVmJ/arquitetura_MCIC.jpg)
 
-N/A
-
 ### 2.1. Rails
 Rails é um _framework_ de aplicações web que inclui tudo o que é necessário para criar uma aplicação web com suporte a banco de dados seguindo o padrão de projeto _Model-View-Controller_.
 Enquanto _framework_, Rails possui alguns pilares fundamentais que o tornam uma excelente ferramenta de desenvolvimento para aplicações web. Os mais importantes são descritos a seguir:
