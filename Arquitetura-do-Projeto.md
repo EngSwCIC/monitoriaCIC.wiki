@@ -49,4 +49,17 @@ O Rack é outro componente que completa a comunicação entre o cliente e a apli
 
 **Segurança**    |    O sistema terá informações pessoais dos alunos e professores registrados no sistema que só poderão ser vistas pelos usuários e administradores do sistema. Ou somente pelos usuários.
 
+## 4. Referências
+### 4.1. [Rails](http://guides.rubyonrails.org/)
+
+### 4.2. [Devise](https://github.com/plataformatec/devise/wiki)
+
+### 4.3. [MySQL](https://www.mysql.com/)
+
+### 4.4. [Puma](http://puma.io/)
+
+### 4.5. [Rack](https://rack.github.io/)
+
+### 4.6. [Bootstrap](https://getbootstrap.com/docs/4.1/getting-started/introduction/)
+
 *Com avanço do desenvolvimento do projeto, a arquitetura pode ter adição de novas _gems_
