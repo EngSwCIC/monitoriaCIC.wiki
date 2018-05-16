@@ -1,5 +1,3 @@
-Em Desenvolvimento...
-
 # Política de _Branching_
 
 A política de _branching_ adotada neste projeto é o já bem conceituado GitFlow, criado por Vincent Driessen. 
