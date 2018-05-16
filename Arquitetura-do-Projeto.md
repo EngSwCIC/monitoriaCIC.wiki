@@ -2,7 +2,7 @@
 Este documento tem por objetivo, apresentar uma visão geral da arquitetura que será utilizada no desenvolvimento do projeto MonitoriaCIC, permitindo um maior entendimento de suas funcionalidades e facilitando a contribuição de desenvolvedores no futuro. Em caso de duvidas a respeito das ferramentas utilizadas, aconselha-se acessar a documentação das mesmas - que será disponibilizada ao final deste documento.
 
 ## 2. Representação da Arquitetura
-![Arquitetura do Projeto](https://preview.ibb.co/dvtQkd/arquitetura_MCIC.jpg)
+![Arquitetura do Projeto](https://preview.ibb.co/dObVmJ/arquitetura_MCIC.jpg)
 
 N/A
 
