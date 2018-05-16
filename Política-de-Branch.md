@@ -14,7 +14,7 @@ Neste projeto adotaremos a divisão padrão de _branching_ recomendada para o us
  Será a _branch_ que contém o código em nível de produção, ou seja, o código da Sprint mais recente existente no projeto. Todo o código novo produzido eventualmente será juntado com esta.
 
 * ### **Branch develop**
- É a _branch_ que contém código em nível preparatório para a próxima entrega de Sprint. Ou seja, quando features são terminadas, elas são juntadas a esta _branch_, testadas, e somente depois a versão mais recente desta é adicionada a uma nova _branch_ release para então ser juntadas com a _branch_ master, como explicado abaixo. Além disso, esta é a _branch_ principal de onde todos os pulls serão realizados.
+ É a _branch_ que contém código em nível preparatório para a próxima entrega de Sprint. Ou seja, quando features são terminadas, elas são juntadas a esta _branch_, testadas, e somente depois a versão mais recente desta é adicionada a uma nova _branch_ release para então serem juntadas com a _branch_ master, como explicado abaixo. Além disso, esta é a _branch_ principal de onde todos os pulls serão realizados.
 
 * ### **Branches feature/**
  São _branches_ nas quais serão desenvolvidos e implementados novos recursos (Stories/Issues). Essas _branches_ têm o nome começando com feature/* (exemplo: feature/login) e são criadas a partir da _branch_ develop. Ao término do desenvolvimento da feature em questão, esta _branch_ será mesclada com a develop e em seguida apagada. 
