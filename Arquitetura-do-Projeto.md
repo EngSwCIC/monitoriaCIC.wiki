@@ -34,11 +34,11 @@ N/A
 ### 2.2. MySQL
 N/A
 
-### 2.3. Rack
-N/A
-
 ### 2.4. Puma
-N/A
+É uma pequena biblioteca que provê um servidor HTTP 1.1 rápido e concorrente para aplicações web em Ruby. Foi desenvolvido para trabalhar em conjunto apenas com o Rack, realizando a comunicação entre o cliente e a aplicação.
+
+### 2.4. Rack
+O Rack é outro componente que completa a comunicação entre o cliente e a aplicação. Ele provê uma interface mínima, modular e adaptável para o desenvolvimento de aplicações web em Ruby. Envolvendo as requisições respostas HTTP da maneira mais simples possível, unificando e refinando a API para servidores web, _frameworks_ web, e softwares no meio em uma única chamada de método.
 
 ### 2.5. Bootstrap
 N/A
