@@ -41,10 +41,7 @@ N/A
 O Rack é outro componente que completa a comunicação entre o cliente e a aplicação. Ele provê uma interface mínima, modular e adaptável para o desenvolvimento de aplicações web em Ruby. Envolvendo as requisições respostas HTTP da maneira mais simples possível, unificando e refinando a API para servidores web, _frameworks_ web, e softwares no meio em uma única chamada de método.
 
 ### 2.5. Bootstrap
-N/A
+É um conjunto de ferramentas _open source_ para o desenvolvimento com HTML, CSS e JS. Auxilia na criação rápida de protótipos, ou para criação de aplicações com sistemas de _grid_ responsivos, componentes pré montados, e poderosos plugins construídos em jQuery.
 
 ## 3. Requisitos e Restrições Arquiteturais
-N/A
-
-## 4. Visão Lógica
 N/A
