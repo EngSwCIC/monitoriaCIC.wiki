@@ -23,8 +23,8 @@ Para usar o Rails, é necessário entender o _design pattern_ MVC (Model-View-Co
 
 3. A camada _View_ é composta de "_templates_" que são responsáveis por prover a representação adequada dos recursos da aplicação. _Templates_ podem vir em vários formatos, mas a maioria são HTML com código Ruby embutido (arquivos HAML). São tipicamente renderizados para gerar uma resposta do controlador, ou para gerar o corpo de um email.
 
-#### 2.2.2. Devise
-É uma solução para autenticação em aplicações Rails. É compatível com o Rack, segue o modelo MVC, permite o _login_ de vários usuários simultaneamente e é baseado em um conceito de modularidade. É uma forma simples de desenvolver um sistema de _login_/_logout_ e até mesmo auxiliar no sistema de registro - já que um dos módulos da _gem_ é voltado para o registro de novos 'recursos' e o envio de email para a confirmação das contas.
+#### 2.2.2. BCrypt
+A _gem_ 'BCrypt' auxilia na segurança das contas dos usuários. A _gem_ realiza, no momento do cadastro, um _hash_ da senha utilizada no cadastro (criptografia) tornando o roubo de senhas de usuário mais difícil de ocorrer.
 
 ### 2.2. MySQL
 É um servidor de banco de dados relacional, com opção _open source_, bastante conhecido. É _multi-threaded_, _multi-user_ e utiliza SQL (_Structured Query Language_). Foi desenvolvido para uso tanto em sistemas críticos quanto para sistemas de uso em massa. Será utilizado no MonitoriaCIC para desenvolvimento e produção do sistema.
@@ -50,14 +50,12 @@ O Rack é outro componente que completa a comunicação entre o cliente e a apli
 ## 4. Referências
 ### 4.1. [Rails](http://guides.rubyonrails.org/)
 
-### 4.2. [Devise](https://github.com/plataformatec/devise/wiki)
+### 4.2. [MySQL](https://www.mysql.com/)
 
-### 4.3. [MySQL](https://www.mysql.com/)
+### 4.3. [Puma](http://puma.io/)
 
-### 4.4. [Puma](http://puma.io/)
+### 4.4. [Rack](https://rack.github.io/)
 
-### 4.5. [Rack](https://rack.github.io/)
-
-### 4.6. [Bootstrap](https://getbootstrap.com/docs/4.1/getting-started/introduction/)
+### 4.5. [Bootstrap](https://getbootstrap.com/docs/4.1/getting-started/introduction/)
 
 *Com avanço do desenvolvimento do projeto, a arquitetura pode ter adição de novas _gems_
