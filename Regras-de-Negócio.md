@@ -13,5 +13,6 @@ No entanto, o usuário deve seguir um conjunto básico de regras no ato de regis
 - RG: o campo é **obrigatório**. Caso o usuário deixe o campo em branco, não será possível realizar o registro.
 - Senha e Confirmar Senha: ambos os campos são **obrigatórios**. Caso o usuário deixe um dos campos em branco, ou os campos contenham senhas diferentes, o cadastro não será realizado. Ainda não há checagem para garantir tamanhos mínimo e máximo, e tipos de caracteres válidos. Essas funcionalidades serão desenvolvidas em _sprints_ futuras.
 
-# 3. Iniciar e fializar sessão no sistema
+# 3. Iniciar e finalizar sessão no sistema
 Dado que o usuário possua uma conta registrada no banco do sistema, é possível entrar com sua conta para que o usuário possa acessar partes que requerem autentificação. é necessário apenas o email usado no registro e a senha cadastrada. Não será possível realizar a autentificação caso a senha esteja vazia ou incorreta, ou o email esteja vazio, incorreto ou em um formato inválido.
+Após a autentificção do usuário, ele poderá acessar à mais páginas, editar seu perfil, e quando desejar, poderá realizar o precesso de saída do sistema ao eslecionar a opção Logout no menu.
