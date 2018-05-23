@@ -22,7 +22,7 @@ Além dos aspectos mais práticos, foi criada uma _issue_ para pesquisa e decis�
 Por fim, foram definidos os papeis de cada um dos membros para essa sprint.
 
 ## 5. Mudanças
-N/A
+Inicialmente a gem 'Devise' seria utilizada para facilitar a criação de usuários e auxiliar no controle de sessões, porém devido a incompatibilidade da gem com o banco de dados, a dificuldade de tratamento de problemas e a documentação ruim para customização, a gem foi retirada da implementação.
 
 ## 6. Backlog
 1. Criação do documento 'Visão Geral' na Wiki (1pts)
