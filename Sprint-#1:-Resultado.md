@@ -37,13 +37,13 @@ Além das _User Stories_ foram concluídas as seguintes atividades de estudo e d
 N/A
 
 ## 3.1. Burndown Chart
-N/A
+![Burndown-Chart](https://preview.ibb.co/cu2rt8/Burndown_Sprint_1.png)
 
 ## 3.2. Velocity Chart
-N/A
+![Velocity-Chart](https://preview.ibb.co/faD9fo/Velocity_Sprint_1.png)
 
 # 4. Gráfico de Commits
-N/A
+![Commits-Sprint-1](https://preview.ibb.co/gx6ZD8/Commits_Sprint_1.png)
 
 # 5. Análise do Scrum Master
 N/A
