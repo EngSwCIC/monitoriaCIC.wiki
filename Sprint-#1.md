@@ -1,5 +1,5 @@
-# Sprint #1
-##1. Resumo da Sprint
+# Sprint \#1
+## 1. Resumo da Sprint
 - Número da Sprint: 1
 - Data de início: 05 de maio de 2018
 - Data de conclusão: 23 de maio de 2018
