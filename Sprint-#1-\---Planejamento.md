@@ -1,4 +1,4 @@
-# Sprint \#1
+# Planejamento
 
 ## 1. Resumo da Sprint
 - Número da Sprint: 1
