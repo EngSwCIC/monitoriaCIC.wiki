@@ -52,4 +52,4 @@ O gráfico apresenta o resultado da conclusão de todas as _issues_ propostas pa
 No gráfico de _commits_ é possível visualizar o problema do abandono dos membros. Nos dias anteriores e no dia de conclusão da _sprint_, o projeto apresenta um número elevado de _commits_. Antes disso, apenas o inicio dos trabalhos o projeto apresentou número elevado de _commits_.
 
 # 5. Análise do Scrum Master
-N/A
+Essa Sprint, de modo geral, foi bem positiva. Apesar das dificuldades encontradas, a equipe foi capaz de se organizar e entregar com sucesso todas as histórias previstas até a data estipulada, ainda que a falta de dois dos membros tenha sido notável (vide Burndown chart). Apesar da produtividade da Sprint, acho que vale ressaltar que encontramos dificuldades ao implementar o banco de dados fornecido pelo monitor da disciplina. Atualmente, ele não está implementado, mas já estamos realizando estudos para avaliar a melhor forma de implementá-lo para Sprints futuras. É clara a melhoria e familiaridade com o framework Rails e entrosamento da equipe, e Sprints futuras tendem a se desenvolver melhor com a experiência que a equipe adquiriu.
