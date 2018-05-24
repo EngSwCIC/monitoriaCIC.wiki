@@ -29,13 +29,16 @@ A _gem_ 'BCrypt' auxilia na segurança das contas dos usuários. A _gem_ realiza
 ### 2.2. MySQL
 É um servidor de banco de dados relacional, com opção _open source_, bastante conhecido. É _multi-threaded_, _multi-user_ e utiliza SQL (_Structured Query Language_). Foi desenvolvido para uso tanto em sistemas críticos quanto para sistemas de uso em massa. Será utilizado no MonitoriaCIC para desenvolvimento e produção do sistema.
 
+### 2.3. Sqlite3
+N/A
+
 ### 2.4. Puma
 É uma pequena biblioteca que provê um servidor HTTP 1.1 rápido e concorrente para aplicações web em Ruby. Foi desenvolvido para trabalhar em conjunto apenas com o Rack, realizando a comunicação entre o cliente e a aplicação.
 
-### 2.4. Rack
+### 2.5. Rack
 O Rack é outro componente que completa a comunicação entre o cliente e a aplicação. Ele provê uma interface mínima, modular e adaptável para o desenvolvimento de aplicações web em Ruby. Envolvendo as requisições respostas HTTP da maneira mais simples possível, unificando e refinando a API para servidores web, _frameworks_ web, e softwares no meio em uma única chamada de método.
 
-### 2.5. Bootstrap
+### 2.6. Bootstrap
 É um conjunto de ferramentas _open source_ para o desenvolvimento com HTML, CSS e JS. Auxilia na criação rápida de protótipos, ou para criação de aplicações com sistemas de _grid_ responsivos, componentes pré montados, e poderosos plugins construídos em jQuery.
 
 ## 3. Requisitos e Restrições Arquiteturais
@@ -52,10 +55,12 @@ O Rack é outro componente que completa a comunicação entre o cliente e a apli
 
 ### 4.2. [MySQL](https://www.mysql.com/)
 
-### 4.3. [Puma](http://puma.io/)
+### 4.3. [Sqlite3](https://www.sqlite.org/docs.html)
 
-### 4.4. [Rack](https://rack.github.io/)
+### 4.4. [Puma](http://puma.io/)
 
-### 4.5. [Bootstrap](https://getbootstrap.com/docs/4.1/getting-started/introduction/)
+### 4.5. [Rack](https://rack.github.io/)
+
+### 4.6. [Bootstrap](https://getbootstrap.com/docs/4.1/getting-started/introduction/)
 
 *Com avanço do desenvolvimento do projeto, a arquitetura pode ter adição de novas _gems_
