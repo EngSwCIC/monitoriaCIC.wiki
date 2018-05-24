@@ -34,16 +34,22 @@ Além das _User Stories_ foram concluídas as seguintes atividades de estudo e d
 - Adequação do projeto ao banco de dados;
 
 # 3. Gráficos
-N/A
+Os gráficos gerados na _sprint_ \#1 estão disponibilizados abaixo. Neles é possível verificar o avanço alcançado durante a _sprint_ e a quantidade de atualizações no repositório que foram necessárias no processo.
 
 ## 3.1. Burndown Chart
 ![Burndown-Chart](https://preview.ibb.co/cu2rt8/Burndown_Sprint_1.png)
 
+No gráfico '_Burndown_' são mostradas todas as _issues_ criadas para _sprint_. Como dito anteriormente, nem todas as _issues_ eram _User Stories_. O gráfico não apresenta quedas constantes devido a desistência dos membros Gabriel Campos Albino e Gustavo da Silva Câmara. Os membros restantes esperaram até a segunda feira anterior ao encerramento da _sprint_ (21/05) para a conclusão das _issues_ inicialmente propostas aos desistentes - as _User Stories_ de registro de alunos, login e logout, que juntas somavam 7pts.
+
 ## 3.2. Velocity Chart
 ![Velocity-Chart](https://preview.ibb.co/faD9fo/Velocity_Sprint_1.png)
 
+O gráfico apresenta o resultado da conclusão de todas as _issues_ propostas para a _sprint_. Como esta foi a primeira _sprint_ o valor médio, atual, do Velocity é 23pts. Com o avanço do projeto e a criação de _issues_ mais complexas, esse número tende a diminuir.
+
 # 4. Gráfico de Commits
 ![Commits-Sprint-1](https://preview.ibb.co/gx6ZD8/Commits_Sprint_1.png)
+
+No gráfico de _commits_ é possível visualizar o problema do abandono dos membros. Nos dias anteriores e no dia de conclusão da _sprint_, o projeto apresenta um número elevado de _commits_. Antes disso, apenas o inicio dos trabalhos o projeto apresentou número elevado de _commits_.
 
 # 5. Análise do Scrum Master
 N/A
