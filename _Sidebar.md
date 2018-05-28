@@ -18,6 +18,6 @@
 
     2.2. Sprint \#2
     
-    - Planejamento
+    - [Planejamento](https://github.com/EngSwCIC/monitoriaCIC/wiki/Sprint-%232)
 
     - Resultado
