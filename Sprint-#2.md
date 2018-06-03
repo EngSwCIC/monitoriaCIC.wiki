@@ -4,7 +4,7 @@
 - Número da Sprint: 2
 - Data de início: 24 de maio de 2018
 - Data de conclusão: 06 de junho de 2018
-- Pontos planejados: 29pts
+- Pontos planejados: 31pts
 
 ## 2. Papéis
 - Scrum Master: @bernas1104
@@ -20,7 +20,7 @@ A partir do dia seguinte à conclusão da primeira _sprint_, foi dado o inicio a
 Os papéis para a segunda _sprint_ foram invertidos, de forma que os membros possam ter contato com os diferentes papéis do método _Scrum_. Um maior cuidado na escolha das _issues_ foi necessário pois a quantidade de membros foi reduzida de quatro para apenas dois membros.
 
 ## 5. Mudanças
-N/A
+Durante o andamento da _sprint_ percebemos que havia a necessidade da adição de mais uma _issue_ para o _backlog_. A _issue_ era a criação de um _dashboard_ para os usuários acessarem as funcionalidades do sistema após a efetivação do _login_.
 
 ## 6. Backlog
 - Eu, enquanto usuário, consigo acessar o meu perfil;
@@ -28,6 +28,7 @@ N/A
 - Eu, enquanto usuário, consigo acessar a página de FAQ;
 - Eu, enquanto administrador, consigo cadastrar professores no sistema;
 - Eu, enquanto usuário (aluno, professor ou administrador), consigo realizar login no sistema;
+- Eu, enquanto usuário e logado no sistema, tenho acesso ao Dashboard;
 
 Além das features descritas acima, há as seguintes tarefas tarefas técnicas:
 - Bugfix: Corrigir o _redirect\_to_ do registro de alunos;
