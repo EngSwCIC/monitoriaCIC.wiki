@@ -21,6 +21,7 @@ Os papéis para a segunda _sprint_ foram invertidos, de forma que os membros pos
 
 ## 5. Mudanças
 Durante o andamento da _sprint_ percebemos que havia a necessidade da adição de mais uma _issue_ para o _backlog_. A _issue_ era a criação de um _dashboard_ para os usuários acessarem as funcionalidades do sistema após a efetivação do _login_.
+Foi adicionado um tópico extra no planejamento para segunda avaliação da disciplina.
 
 ## 6. Backlog
 - Eu, enquanto usuário, consigo acessar o meu perfil;
@@ -40,3 +41,10 @@ Além das features descritas acima, há as seguintes tarefas tarefas técnicas:
   - Validar CPF;
   - Validar RG;
   - Validar Senha e Confirmação de Senha.
+
+## 7. BDD's e TDD's
+Na segunda _sprint_ a avaliação individual dos membros do grupo será baseada, em parte, na criação de testes para uma determinada feature. Os testes devem ser baseados nos modelos _Behaviour Driven Development_ e _Test Driven Development_.
+As _branches_ criadas para tal avaliação irão seguir o padrão "tests/<feature>". Abaixo serão informadas as _branches_ criadas e seus responsáveis:
+
+- Branch: tests/registroAluno | Responsável: Bernardo Costa Nascimento (@bernas1104);
+- Branch: tests/ ...          | Responsável: João Marcos Schmaltz Duda (@JomaSwow);
