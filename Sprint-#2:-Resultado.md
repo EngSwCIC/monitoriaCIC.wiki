@@ -54,4 +54,4 @@ Apesar de 5pts não terem sido concluídos, a medida _velocity_ aumentou nessa _
 No gráfico de _commits_ é possível verificar o problema anteriormente citado da dificuldade em relação aos testes. Nos dias antes da conclusão da _sprint_, há uma pausa nos commits do projeto. Os membros da equipe enfrentaram muita dificuldade e, apenas no último dia, conseguiram concluir os testes e realizar os últimos _commits_.
 
 # 5. Análise do Scrum Master
-N/A
+No geral a _sprint_ foi bem sucedida. A equipe teve alguns problemas com o desenvolvimento dos testes unitários, porém foi possível contorná-los. Duas features não foram concluídas a tempo mas já estão bem adiantadas - página de edição do perfil e atualização dos dados cadastrais. A prática dos testes unitários deverá ser mais suave nas próximas _sprints_, o que deve acelerar o desenvolvimento e correção de problemas nas próximas features.
