@@ -30,7 +30,8 @@ A _gem_ 'BCrypt' auxilia na segurança das contas dos usuários. A _gem_ realiza
 É um servidor de banco de dados relacional, com opção _open source_, bastante conhecido. É _multi-threaded_, _multi-user_ e utiliza SQL (_Structured Query Language_). Foi desenvolvido para uso tanto em sistemas críticos quanto para sistemas de uso em massa. Será utilizado no MonitoriaCIC para desenvolvimento e produção do sistema.
 
 ### 2.3. Sqlite3
-N/A
+É uma biblioteca que implementa um banco de dados SQL transacional, auto contido, serveless e leve. Extensamente testado e resistente à falhas é uma excelente opção para aplicações embarcadas, sistemas de usuário único, aplicações mobile, etc...
+Apesar de não ser um banco de dados próprio para aplicações Web, é uma excelente opção para a fase de desenvolvimento e testes desse tipo de aplicação.
 
 ### 2.4. Puma
 É uma pequena biblioteca que provê um servidor HTTP 1.1 rápido e concorrente para aplicações web em Ruby. Foi desenvolvido para trabalhar em conjunto apenas com o Rack, realizando a comunicação entre o cliente e a aplicação.
