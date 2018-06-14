@@ -15,8 +15,6 @@ Levando em consideração a universidade como um centro de excelência de ensino
 ### 1.4. Desenvolvedores
 O MonitoriaCIC é um projeto de disciplina e, portanto, possui uma equipe de desenvolvimento pequena. A equipe é composta por:
 - Bernardo Costa Nascimento
-- Gabriel Campos Albino
-- Gustavo da Silva Câmara
 - João Marcos Schmaltz Duda
 
 Além dos alunos diretamente envolvidos, ainda há o suporte do monitor Rafael Fazzolino e da professora Dra. Genaína Nunes Rodrigues.
