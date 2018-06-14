@@ -1,13 +1,26 @@
 # 1. Resumo da Sprint
 **Pontos concluídos:** 25pts
-- N/A
-- N/A
-- N/A 
-- N/A
+- Issues Técnicas
+  - Bugfix: Registro
+  - Enhancement: Validar os dados do registro:
+    - Validar nome;
+    - Validar email;
+    - Validar matrícula;
+    - Validar CPF;
+    - Validar RG;
+    - Validar senha.
+  - Estudo: Implementar diferentes níveis de acesso
+  - Enhencement: Login
+- User Stories
+  - Eu, enquanto professor, consigo me registrar no sistema;
+  - Eu, enquanto usuário do sistema e estando logado, consigo acessar o Dashboard;
+  - Eu, enquanto usuário, consigo acessar a página de FAQ;
+  - Eu, enquanto usuário, consigo acessar a página Sobre;
+  - Eu, enquanto usuário, sou redirecionado para o site do Departamento de Ciência da Computação UnB;
 
 **Pontos não concluídos:** 5 pts
-- N/A
-- N/A
+- Eu, enquanto aluno ou professor e estando logado, consigo acessar a página Editar Perfil;
+- Eu, enquanto aluno ou professor e estando logado, consigo editar os meus dados cadastrais.
 
 # 2. Retrospectiva
 ## 2.1. Pontos Positivos
@@ -20,8 +33,6 @@ N/A
 N/A
 
 # 3. Gráficos
-N/A
-
 ## 3.1. Burndown Chart
 ![Burndown-Chart](https://preview.ibb.co/ikyGKd/image.png)
 
