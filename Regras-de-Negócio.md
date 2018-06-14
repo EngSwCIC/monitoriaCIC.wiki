@@ -13,6 +13,9 @@ No entanto, o usuário deve seguir um conjunto básico de regras no ato de regis
 - RG: o campo é **obrigatório**, deve ter pelo menos 7 dígitos e apenas números. Caso o usuário deixe o campo em branco, insira um RG menor do que 7 dígitos ou coloque caracteres diferentes de números, não será possível realizar o registro.
 - Senha e Confirmar Senha: ambos os campos são **obrigatórios** e devem ter tamanho de 6 a 12 caracteres. Caso o usuário deixe um dos campos em branco, seja menor do que 6 ou maior do que 12 caracteres, ou os campos contenham senhas diferentes, o cadastro não será realizado.
 
+## 2.2. Professores
+Em desenvolvimento.
+
 # 3. Iniciar e finalizar sessão no sistema
 Dado que o usuário possua uma conta registrada no banco do sistema, é possível entrar com sua conta para que o usuário possa acessar partes que requerem autenticação. É necessário apenas o email usado no registro e a senha cadastrada. Não será possível realizar a autenticação caso a senha esteja vazia ou incorreta, ou o email esteja vazio, incorreto ou em um formato inválido.
 
