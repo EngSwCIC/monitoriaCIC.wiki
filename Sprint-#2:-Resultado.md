@@ -24,13 +24,18 @@
 
 # 2. Retrospectiva
 ## 2.1. Pontos Positivos
-N/A
+- Testes Unitários para avaliação foram concluídos;
+- Implementação das validações, melhorando o uso do sistema;
+- Apesar das baixas na equipe, foi possível manter o nível de desenvolvimento;
+- Melhor compreensão da teoria de testes.
 
 ## 2.2. Pontos Negativos
-N/A
+- Não foi possível concluir todas as features;
+- Apesar da conclusão dos testes unitários para a avaliação, foi necessário um esforço muito grande que emperrou o desenvolvimento das outras atividades;
 
 ## 2.3. Sugestões de Melhoria
-N/A
+- É necessário estudar mais a teoria de testes unitários para acelerar a produção dos próximos testes;
+- Melhorando a habilidade com os testes, focar mais no desenvolvimento para conseguir entregar todas as _user stories_.
 
 # 3. Gráficos
 ## 3.1. Burndown Chart
