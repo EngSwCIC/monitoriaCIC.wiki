@@ -17,7 +17,6 @@ Para última _sprint_ irá ocorrer o pareamento - usando o software Discord - pa
 Para última _sprint_ do semestre devemos concluir o sistema do MonitoriaCiC. O sistema, atualmente (20/06/2018), conta com registro de alunos e professores e login dos usuários. Os próximos passos são o desenvolvimento dos sistemas:
 - Cadastro de disciplinas pelos professores;
 - Aplicação para monitoria por parte dos alunos;
-- Definição de um controle de datas para inicio das aplicações (administração);
 - Sistema de definição do(s) monitor(es) escolhido(s) para cada disciplina;
 - Cadastro dos dados bancários dos usuários;
 - Função de exclusão dos alunos formados no semestre;
