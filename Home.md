@@ -6,8 +6,8 @@ O MonitoriaCIC é um sistema que visa auxiliar o departamento no cadastro e sele
 
 No MonitoriaCIC os usuários podem*:
 - Registrar-se;
-- Escolher disciplinas para serem monitores;
-- Acompanhar sua inscrição na monitoria;
+- Escolher disciplinas para serem monitor;
+- Acompanhar sua inscrição para monitoria;
 - Cadastrar seus dados bancários para monitoria remunerada;
 
 
