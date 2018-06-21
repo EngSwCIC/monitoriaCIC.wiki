@@ -3,7 +3,7 @@
 - Número da _sprint_: 3
 - Data de Início: 14 de junho de 2018;
 - Data de conclusão: 04 de julho de 2018;
-- Pontos planejados:
+- Pontos planejados: 20pts.
 
 ## 2. Papéis
 - Scrum Master: @JomaSnow;
@@ -11,7 +11,7 @@
 - Dev Team: @JomaSnow e @bernas1104;
 
 ## 3. Duplas de Pareamento
-N/A
+Para última _sprint_ irá ocorrer o pareamento - usando o software Discord - para alinhar a produção de código, assim como a equipe poder se ajudar para a última entrega que, do ponto de vista de features, será a maior de todas as _sprints_ realizadas.
 
 ## 4. Planejamento da Sprint
 Para última _sprint_ do semestre devemos concluir o sistema do MonitoriaCiC. O sistema, atualmente (20/06/2018), conta com registro de alunos e professores e login dos usuários. Os próximos passos são o desenvolvimento dos sistemas:
@@ -22,13 +22,24 @@ Para última _sprint_ do semestre devemos concluir o sistema do MonitoriaCiC. O 
 - Cadastro dos dados bancários dos usuários;
 - Função de exclusão dos alunos formados no semestre;
 - Acompanhamento do processo de escolha dos monitores;
+
 Para última entrega também será necessário o desenvolvimento de todos os testes para todas as features introduzidas desde a _sprint_ 1. Serão realizados testes de integração e unitários utilizando o Cucumber e RSpec respectivamente.
 
 ## 5. Mudanças
 N/A
 
 ## 6. Backlog
-N/A
+- Feature: Página de Perfil;
+- Feature: Editar Perfil;
+- Feature: Página disciplinas;
+- Feature: Registrar disciplinas;
+- Feature: Apagar disciplinas;
+- Feature: Editar disciplinas;
+- Feature: Página monitoria;
+- Feature: Voluntariar monitor;
+- Feature: Escolha monitor;
+- Feature: Cadastro dos dados bancários;
+- Feature: Apagar alunos formados;
 
 ## 7. Testes de Integração e Unitários
 Como dito no tópico 4., para última entrega todas as features descritas no repositório precisam estar devidamente testadas. Tal como na _sprint_ 3, as _branches_ de teste irão seguir o formato "tests/<nome\_da\_feature>" e serão desenvolvidas pelo responsável da feature.
