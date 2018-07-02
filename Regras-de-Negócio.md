@@ -22,4 +22,4 @@ Dado que o usuário possua uma conta registrada no banco do sistema, é possíve
 Após a autenticação do usuário, ele poderá acessar à mais páginas, editar seu perfil, e quando desejar, poderá realizar o processo de saída do sistema ao selecionar a opção Logout no menu.
 
 # 4. Diagrama de caso de uso UML
-[[DiagramaUML.PNG]]
+![](https://github.com/EngSwCIC/monitoriaCIC/blob/master/DiagramaUML.PNG)
