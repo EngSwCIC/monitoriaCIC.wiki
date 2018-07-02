@@ -20,3 +20,6 @@ Em desenvolvimento.
 Dado que o usuário possua uma conta registrada no banco do sistema, é possível entrar com sua conta para que o usuário possa acessar partes que requerem autenticação. É necessário apenas o email usado no registro e a senha cadastrada. Não será possível realizar a autenticação caso a senha esteja vazia ou incorreta, ou o email esteja vazio, incorreto ou em um formato inválido.
 
 Após a autenticação do usuário, ele poderá acessar à mais páginas, editar seu perfil, e quando desejar, poderá realizar o processo de saída do sistema ao selecionar a opção Logout no menu.
+
+# 4. Diagrama de caso de uso UML
+![](C:\Users\Joma Snow\Pictures\Screenshots\DiagramaUML.PNG)
