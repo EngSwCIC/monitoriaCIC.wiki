@@ -5,7 +5,6 @@ O MonitoriaCIC é um projeto desenvolvido para a disciplina de Engenharia de Sof
 ### 1.2. Objetivos*
 - Automatizar a inscrição dos alunos para postos de monitoria;
 - Automatizar a seleção dos monitores para as disciplinas do departamento de Ciência da Computação;
-- Criar um canal de comunicação direto entre alunos e monitores;
 - Estender o sistema para outros departamentos da Universidade de Brasília;
 
 ### 1.3. Contexto
