@@ -21,7 +21,25 @@ No entanto, o usuário deve seguir um conjunto básico de regras no ato de regis
 - Senha: é **obrigatória**. Deve possuir entre 6 e 12 caracteres quaisquer.
 
 ## 2.3 Dados Bancários
+Para cadastrar dados bancários no sistema, o usuário deve ser um aluno e estar logado em sua conta. Após o login, basta clicar no link "Dados Bancários" presente na sidebar da dashboard. Na página aberta, o usuário - caso não tenha cadastrado dados bancários ainda - deve clicar em "Adicionar". Caso o usuário já tenha dados bancários cadastrados, irá ver seus dados e as opções "Editar dados" e "Apagar dados".
+Para cadastrar e editar os dados, o aluno deve seguir as regas:
+- Banco: é **obrigatório**. Deve possuir entre 6 e 25 caracteres contendo apenas letras e espaços.
+- Agência: é **obrigatória**. Deve conter apenas números.
+- Conta Corrente: é **obrigatória**. Deve conter apenas números.
 
+## 2.4 Disciplinas
+Para cadastrar disciplinas no sistema, o usuário deve ser um administrador do sistema e estar logado em sua conta. Após o login, o administrador deve clicar em "Disciplinas" na sidebar da dashboard. Na página aberta, basta clicar em "Adicionar nova Disciplina". Para editar alguma disciplina, basta procurar a disciplina desejada na tela e clicar em "Mais informações". Na página que for aberta, o usuário deve clicar em "Editar Disciplina".
+Para cadastrar ou editar disciplinas, o administrador deve seguir as regras:
+- Nome: é **obrigatório**. Deve conter apenas letras e espaços.
+- Créditos (todos): são **obrigatórios**. Deve conter apenas números.
+- Tipo: selecionar entre optativa e obrigatória.
+
+## 2.5 Turmas
+Para cadastrar turmas no sistema, o usuário deve ser um professor do sistema e estar logado em sua conta. Após o login, o professor deve clicar em "Turmas" na sidebar da dashboard. Na página aberta, para adicionar turmas, basta clicar em "Adicionar". Para editar ou deletar turmas, basta clicar nos respectivos botões para uma dada turma na lista de turmas do professor. Para cadastrar e editar turmas, o professor deve seguir as regras:
+- Turma: é **obrigatório**. Deve conter apenas letras.
+- Professor: é **obrigatório**. No entanto, vem automaticamente preenchido de acordo com o professor realizando a ação.
+- Disciplina: é **obrigatório**. O professor deve escolher uma disciplina dentro da lista de disciplinas cadastradas no sistema.
+- Bolsas: é **obrigatório**. O professor deve escolher uma quantidade de bolsas disponíveis para a turma.
 
 # 3. Iniciar e finalizar sessão no sistema
 Dado que o usuário possua uma conta registrada no banco do sistema, é possível entrar com sua conta para que o usuário possa acessar partes que requerem autenticação. É necessário apenas o email usado no registro e a senha cadastrada. Não será possível realizar a autenticação caso a senha esteja vazia ou incorreta, ou o email esteja vazio, incorreto ou em um formato inválido.
