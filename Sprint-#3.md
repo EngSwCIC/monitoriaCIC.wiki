@@ -3,7 +3,7 @@
 - Número da _sprint_: 3
 - Data de Início: 14 de junho de 2018;
 - Data de conclusão: 04 de julho de 2018;
-- Pontos planejados: 20pts.
+- Pontos planejados: 30pts.
 
 ## 2. Papéis
 - Scrum Master: @JomaSnow;
