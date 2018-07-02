@@ -14,7 +14,14 @@ No entanto, o usuário deve seguir um conjunto básico de regras no ato de regis
 - Senha e Confirmar Senha: ambos os campos são **obrigatórios** e devem ter tamanho de 6 a 12 caracteres. Caso o usuário deixe um dos campos em branco, seja menor do que 6 ou maior do que 12 caracteres, ou os campos contenham senhas diferentes, o cadastro não será realizado.
 
 ## 2.2. Professores
-Em desenvolvimento.
+É possível realizar o registro de professores logo na página inicial da aplicação. Para realizar o cadastro o professor deve preencher o cadastro com os dados: nome, username, email, senha e confirmação de senha. O professor deve seguir algumas regras ao preencher o cadastro:
+- Nome: é **obrigatório**. Deve possuir entre 3 e 50 caracteres que sejam apenas letras e espaços.
+- Username: é **obrigatório**. Deve possuir entre 3 e 15 caracteres que podem ser letras, números e underscore.
+- Email: é **obrigatório**. Deve ser único no sistema e deve ser um email da UnB.
+- Senha: é **obrigatória**. Deve possuir entre 6 e 12 caracteres quaisquer.
+
+## 2.3 Dados Bancários
+
 
 # 3. Iniciar e finalizar sessão no sistema
 Dado que o usuário possua uma conta registrada no banco do sistema, é possível entrar com sua conta para que o usuário possa acessar partes que requerem autenticação. É necessário apenas o email usado no registro e a senha cadastrada. Não será possível realizar a autenticação caso a senha esteja vazia ou incorreta, ou o email esteja vazio, incorreto ou em um formato inválido.
