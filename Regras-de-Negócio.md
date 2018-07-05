@@ -41,6 +41,9 @@ Para cadastrar turmas no sistema, o usuário deve ser um professor do sistema e 
 - Disciplina: é **obrigatório**. O professor deve escolher uma disciplina dentro da lista de disciplinas cadastradas no sistema.
 - Bolsas: é **obrigatório**. O professor deve escolher uma quantidade de bolsas disponíveis para a turma.
 
+## 2.6 Monitoria
+N/A
+
 # 3. Iniciar e finalizar sessão no sistema
 Dado que o usuário possua uma conta registrada no banco do sistema, é possível entrar com sua conta para que o usuário possa acessar partes que requerem autenticação. É necessário apenas o email usado no registro e a senha cadastrada. Não será possível realizar a autenticação caso a senha esteja vazia ou incorreta, ou o email esteja vazio, incorreto ou em um formato inválido.
 
