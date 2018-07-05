@@ -1,6 +1,17 @@
 ## 1. Introdução
 ### 1.1. Descrição
-O MonitoriaCIC é um projeto desenvolvido para a disciplina de Engenharia de Software (2018/1). O sistema serve para automatizar as inscrições e seleções de monitores para as disciplinas do depertamento de Ciência da Computação da Universidade de Brasília - podendo, eventualmente, ser estendido para outros departamentos da UnB. No sistema é possível se cadastrar; Adicionar, editar e remover disciplinas; Adicionar, editar e remover turmas de disciplinas, Aplicar e desistir do processo de seleção de monitores; Aceitar ou recusar um aluno como monitor; Adicionar e remover os dados bancários de um aluno; E editar o perfil de usuário.
+O MonitoriaCIC é um projeto desenvolvido para a disciplina de Engenharia de Software (2018/1). O sistema serve para automatizar as inscrições e seleções de monitores para as disciplinas do depertamento de Ciência da Computação da Universidade de Brasília - podendo, eventualmente, ser estendido para outros departamentos da UnB. No sistema é possível:
+- Se cadastrar; 
+- Adicionar, editar e remover disciplinas;
+- Adicionar, editar e remover turmas de disciplinas;
+- Aplicar e desistir do processo de seleção de monitores; 
+- Aceitar ou recusar um aluno como monitor;
+- Adicionar e remover os dados bancários de um aluno;
+- E editar o perfil de usuário.
+
+O sistema foi totalmente desenvolvido utilizando Ruby on Rails e foi extensamente testado utilizando RSpec e Cucumber.
+Os testes podem ser encontrados no diretório raiz da aplicação nas pastas 'spec/' e 'features/' respecitvamente.
+Além disso, clicando [aqui](https://app.zenhub.com/workspace/o/engswcic/monitoriacic/boards?repos=131644240) é possível verificar como foram os andamentos das _sprints_ de desenvolvimento do sistema pelos gráficos de _burndown_ e _velocity_.
 
 ### 1.2. Objetivos
 - Automatizar a inscrição dos alunos para postos de monitoria;
