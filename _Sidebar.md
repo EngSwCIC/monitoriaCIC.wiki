@@ -26,4 +26,4 @@
 
     - [Planejamento](https://github.com/EngSwCIC/monitoriaCIC/wiki/Sprint-%233)
 
-    - Resultado
+    - [Resultado](https://github.com/EngSwCIC/monitoriaCIC/wiki/Sprint-%233:-Resultado)
