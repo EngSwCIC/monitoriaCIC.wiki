@@ -32,13 +32,30 @@
 
 # 3. Gráficos
 ## 3.1. Burndown Chart
-N/A
+![burdown-chart](https://preview.ibb.co/cYjwwd/image.png)
+
+O gráfico de _burndown_ mostra que ao final da _sprint_, foi necessário acelerar o processo de desenvolvimento para conseguirmos concluir tudo. Isso se deve a dois motivos: equipe reduzida e a carga de final de semestre.
+
+Apesar disso, conseguimos manter uma velocidade relativamente constante durante o período da última _sprint_ e, diferentemente da _sprint_ \#2, conseguimos completar todos os pontos previstos.
 
 ## 3.2. Velocity Chart
-N/A
+![velocity-chart](https://preview.ibb.co/nGzt9y/image.png)
+
+No gráfico de _velocity_, é possível verificar que a _sprint_ \#3 foi a que teve o maior número de pontos previstos.
+As primeiras duas _sprints_ foram mais focadas em desenvolver a base do sistema, que continha ações básicas como:
+- Estudo do framework Rails;
+- Estudo do banco de dados;
+- Estudo de gems necessárioas
+- Cadastro e edição de alunos e professores;
+- Cadastro, edição e remoção de dados bancários;
+- Desenvolvimento do layout básico;
+- Desenvolvimento dos primeiros testes.
+O que gerou uma carga maior para a última _sprint_, onde foi desenvolvido a parte principal do sistema: a aplicação e aceitação/rejeição de candidatos à monitoria.
 
 ## 3.3. Release Chart
-N/A
+![release-chart](https://preview.ibb.co/bsNGwd/image.png)
+
+O gráfico de _release_ mostra os pontos desenvolvidos até a entrega final do sistema. É possível observar que foi possível concluir o sistema com 1 dia de antecedência.
 
 # 4. Commits Chart
 N/A
