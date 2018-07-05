@@ -40,7 +40,7 @@ Ao final da _sprint_ foram encontrados _bugs_ na atualização do status da insc
 - Feature: Voluntariar monitor;
 - Feature: Escolha monitor;
 - Feature: Cadastro dos dados bancários;
-- Feature: Apagar alunos formados;
+- Feature: Apagar alunos;
 - Epic: CRUD Turma;
 - Hotfix: Refatorar permissões de Disciplina;
 - Hotfix: Atualização do status de monitoria;
