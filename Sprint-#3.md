@@ -3,7 +3,7 @@
 - Número da _sprint_: 3
 - Data de Início: 14 de junho de 2018;
 - Data de conclusão: 06 de julho de 2018;
-- Pontos planejados: 29pts.
+- Pontos planejados: 30pts.
 
 ## 2. Papéis
 - Scrum Master: @JomaSnow;
@@ -25,7 +25,7 @@ Para última _sprint_ do semestre devemos concluir o sistema do MonitoriaCiC. O 
 Para última entrega também será necessário o desenvolvimento de todos os testes para todas as features introduzidas desde a _sprint_ 1. Serão realizados testes de integração e unitários utilizando o Cucumber e RSpec respectivamente.
 
 ## 5. Mudanças
-Nos últimos dias de _sprint_ foi verificado um entendimento errado do banco de dados. Para corrigir, foi necessário adicionar um _hotfix_ à branch _develop_. Além disso, foram desenvolvidos CRUDs para Disciplinas e Turmas que não estavam previstos inicialmente, aumento o total de pontos da _sprint_ para 29 pontos.
+Nos últimos dias de _sprint_ foi verificado um entendimento errado do banco de dados. Para corrigir, foi necessário adicionar um _hotfix_ à branch _develop_. Além disso, foram desenvolvidos CRUDs para Disciplinas e Turmas que não estavam previstos inicialmente, aumento o total de pontos da _sprint_ para 30 pontos.
 
 Ao final da _sprint_ foram encontrados _bugs_ na atualização do status da inscrição de monitoria. Também foram encontrados problemas em alguns dos testes unitários - quando executado em conjunto com todo o restante - devido a conflitos entre as _fixtures_ e _factories_ utilizadas. Adicionalmente foi corrigido todo o layout do site para uma versão final.
 
