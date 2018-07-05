@@ -30,8 +30,8 @@ Nos últimos dias de _sprint_ foi verificado um entendimento errado do banco de 
 Ao final da _sprint_ foram encontrados _bugs_ na atualização do status da inscrição de monitoria. Também foram encontrados problemas em alguns dos testes unitários - quando executado em conjunto com todo o restante - devido a conflitos entre as _fixtures_ e _factories_ utilizadas. Adicionalmente foi corrigido todo o layout do site para uma versão final.
 
 ## 6. Backlog
-- Feature: Página de Perfil;
-- Feature: Editar Perfil;
+- Feature: Editar perfil de aluno;
+- Feature: Editar perfil de professor;
 - Feature: Página disciplinas;
 - Feature: Registrar disciplinas;
 - Feature: Apagar disciplinas;
