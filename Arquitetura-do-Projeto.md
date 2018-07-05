@@ -1,7 +1,7 @@
 ## 1. Introdução
 Este documento tem por objetivo apresentar uma visão geral da arquitetura que será utilizada no desenvolvimento do projeto MonitoriaCIC, permitindo um maior entendimento de suas funcionalidades e facilitando a contribuição de desenvolvedores no futuro. Em caso de dúvidas a respeito das ferramentas utilizadas, aconselha-se acessar a documentação das mesmas - que será disponibilizada ao final deste documento.
 
-## 2. Representação da Arquitetura*
+## 2. Representação da Arquitetura
 ![Arquitetura do Projeto](https://preview.ibb.co/bOvi6T/arquitetura.png)
 
 ### 2.1. Rails
@@ -63,5 +63,3 @@ O Rack é outro componente que completa a comunicação entre o cliente e a apli
 ### 4.5. [Rack](https://rack.github.io/)
 
 ### 4.6. [Bootstrap](https://getbootstrap.com/docs/4.1/getting-started/introduction/)
-
-*Com avanço do desenvolvimento do projeto, a arquitetura pode ter adição de novas _gems_
