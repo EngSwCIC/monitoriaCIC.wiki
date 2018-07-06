@@ -42,7 +42,13 @@ Para cadastrar turmas no sistema, o usuário deve ser um professor do sistema e 
 - Bolsas: é **obrigatório**. O professor deve escolher uma quantidade de bolsas disponíveis para a turma.
 
 ## 2.6 Monitoria
-N/A
+Para realizar sua inscrição como monitor em uma turma, o aluno deve estar logado em sua conta, e clicar em "Monitoria" na sidebar da dashboard. Será exibido, no lado direito da página, todas as turmas cadastradas que possuem vagas para monitor e seus respectivos professores. Para iniciar o processo de inscrição, o aluno deve clicar em "Aplicar para monitoria" e preencher as seguintes informações:
+- Remuneração: O aluno deve escolher se quer aplicar como monitor voluntário ou remunerado. Este campo é **obrigatório**.
+- Turma: O aluno deve escolher para qual turma daquela disciplina tem preferência em auxiliar. Este campo também é **obrigatório**.
+- Descrição: Deve preencher com a menção obtida na disciplina e o IRA atual. **Obrigatório**.
+Para efetivar a inscrição, o aluno necessitará apenas apertar em "Cadastrar". Sua situação será então avaliada pelo professor da disciplina, e a situação de sua aplicação ficará como "pendente" até que a mesma seja avaliada. Caso queira, o aluno pode remover sua aplicação naquela turma.
+
+Logado como professor, para avaliar inscrições de monitoria em suas turmas, basta navegar até a página de monitoria (mesmo procedimento de alunos). O professor verá apenas as suas turmas e, caso alguma delas tenha aplicações para monitor, um botão ficará clicável para exibir a lista de monitores candidatos inscritos naquela turma. Ao clicar em "Ver lista de monitores", todas as aplicações de alunos daquela turma serão exibidas para que o professor possa alterar a situação das mesmas para "Rejeitada" ou "Aceita", a critério do professor. 
 
 # 3. Iniciar e finalizar sessão no sistema
 Dado que o usuário possua uma conta registrada no banco do sistema, é possível entrar com sua conta para que o usuário possa acessar partes que requerem autenticação. É necessário apenas o email usado no registro e a senha cadastrada. Não será possível realizar a autenticação caso a senha esteja vazia ou incorreta, ou o email esteja vazio, incorreto ou em um formato inválido.
