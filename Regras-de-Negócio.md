@@ -1,8 +1,8 @@
 # 1. Introdução
 Aqui serão definidas as regras para utilização do sistemas, além da definição dos cenários para testes no sistema - utilizando o Cucumber/Capybara e RSpec.
 
-# 2. Registro no sistema
-## 2.1. Alunos
+# 2. Regras das entidades do sistema
+## 2.1. Registro de alunos
 É possível realizar registro de alunos no sistema logo na página inicial da aplicação. Para realizar o cadastro, o usuário deve preencher o formulário com os campos: nome, matrícula, email, CPF, RG, senha e confirmação de senha. É de responsabilidade do usuário a veracidade dos dados.
 
 No entanto, o usuário deve seguir um conjunto básico de regras no ato de registro. Quais sejam:
@@ -13,12 +13,15 @@ No entanto, o usuário deve seguir um conjunto básico de regras no ato de regis
 - RG: o campo é **obrigatório**, deve ter pelo menos 7 dígitos e apenas números. Caso o usuário deixe o campo em branco, insira um RG menor do que 7 dígitos ou coloque caracteres diferentes de números, não será possível realizar o registro.
 - Senha e Confirmar Senha: ambos os campos são **obrigatórios** e devem ter tamanho de 6 a 12 caracteres. Caso o usuário deixe um dos campos em branco, seja menor do que 6 ou maior do que 12 caracteres, ou os campos contenham senhas diferentes, o cadastro não será realizado.
 
-## 2.2. Professores
+## 2.2. Registro de professores
 É possível realizar o registro de professores logo na página inicial da aplicação. Para realizar o cadastro o professor deve preencher o cadastro com os dados: nome, username, email, senha e confirmação de senha. O professor deve seguir algumas regras ao preencher o cadastro:
 - Nome: é **obrigatório**. Deve possuir entre 3 e 50 caracteres que sejam apenas letras e espaços.
 - Username: é **obrigatório**. Deve possuir entre 3 e 15 caracteres que podem ser letras, números e underscore.
 - Email: é **obrigatório**. Deve ser único no sistema e deve ser um email da UnB.
 - Senha: é **obrigatória**. Deve possuir entre 6 e 12 caracteres quaisquer.
+
+## 2.3. Registro de administradores
+É possível realizar o registro de Admins no sistema. É necessário usar uma conta de admin para adicionar Disciplinas ao sistema e apagar alunos. Para cadastrar um Admin, acesse <endereço_base>/admins/new. Como a página de registro de Admin só irá constar nas versões de desenvolvimento e testes do sistema, não há regras de uso. Porém, para funcionar de maneira correta, e-mail e password são necessários.
 
 ## 2.3 Dados Bancários
 Para cadastrar dados bancários no sistema, o usuário deve ser um aluno e estar logado em sua conta. Após o login, basta clicar no link "Dados Bancários" presente na sidebar da dashboard. Na página aberta, o usuário - caso não tenha cadastrado dados bancários ainda - deve clicar em "Adicionar". Caso o usuário já tenha dados bancários cadastrados, irá ver seus dados e as opções "Editar dados" e "Apagar dados".
