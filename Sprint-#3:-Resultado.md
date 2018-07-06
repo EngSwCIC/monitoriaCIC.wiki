@@ -58,7 +58,7 @@ O que gerou uma carga maior para a última _sprint_, onde foi desenvolvido a par
 O gráfico de _release_ mostra os pontos desenvolvidos até a entrega final do sistema. É possível observar que foi possível concluir o sistema com 1 dia de antecedência.
 
 # 4. Commits Chart
-N/A
+![commits-chart](https://preview.ibb.co/fdLp1d/image.png)
 
 # 5. Análise do Scrum Master
 De maneira geral, o desenvolvimento do sistema não gerou muitas dificuldades. A equipe teve problemas com relação ao tempo - considerando que tinha metade do tamanho previsto, com apenas 2 membros -, além de problemas no entendimento do Banco de Dados fornecido (que não teve uma explicação, ou diagramas MER/MR para facilitar o uso). Ainda sobre o Banco de Dados, o mesmo possui vários problemas de redundância, além de chaves compostas - que ActiveRecord não aceita - e pequenas mudanças foram necessárias para possibilitar o avanço do desenvolvimento.
