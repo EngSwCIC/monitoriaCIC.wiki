@@ -60,6 +60,8 @@ O gráfico de _release_ mostra os pontos desenvolvidos até a entrega final do s
 # 4. Commits Chart
 ![commits-chart](https://preview.ibb.co/fdLp1d/image.png)
 
+Como citado anteriormente, o gráfico de _commits_ mostra aceleração que foi necessária para finalizar a entrega do sistema. Os dias que antecederam a entrega foram os dias de maior atividade no repositório.
+
 # 5. Análise do Scrum Master
 De maneira geral, o desenvolvimento do sistema não gerou muitas dificuldades. A equipe teve problemas com relação ao tempo - considerando que tinha metade do tamanho previsto, com apenas 2 membros -, além de problemas no entendimento do Banco de Dados fornecido (que não teve uma explicação, ou diagramas MER/MR para facilitar o uso). Ainda sobre o Banco de Dados, o mesmo possui vários problemas de redundância, além de chaves compostas - que ActiveRecord não aceita - e pequenas mudanças foram necessárias para possibilitar o avanço do desenvolvimento.
 
