@@ -8,7 +8,7 @@
 ## 2. Papéis
 - Scrum master: @Caiofasolak
 - Product Owner: @Axelmar
-- Dev Team: @gitgut e @Gagocampos
+- Dev Team: @jeanrodriguesmagal e @brunohrguedes
 
 ## 3. Duplas de pareamento
 Como a equipe tem tamanho muito reduzido, o pair-programming não deve ser implementado.
