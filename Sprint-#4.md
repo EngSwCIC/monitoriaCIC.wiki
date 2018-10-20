@@ -20,22 +20,13 @@ Após nos ser passado o padrão de como deveria ser a 4ª sprint do projeto de M
 Por fim, foram definidos os papeis de cada um dos membros para essa sprint.
 
 ## 5. Mudanças
-- Inicialmente a gem 'Devise' seria utilizada para facilitar a criação de usuários e auxiliar no controle de sessões, porém devido a incompatibilidade da gem com o banco de dados, a dificuldade de tratamento de problemas e a documentação ruim para customização, a gem foi retirada da implementação.
+- Inicialmente deveriamos achar mais features para implementar na aplicação, porém algumas mudanças em relação ao login e ao banco de dados tiveram que ser feitas para conseguirmos rodas a aplicação e verificar o que iremos adicionar como novas features.
 
 ## 6. Backlog
-- Criação do documento 'Visão Geral' na Wiki (1pts)
 - Wiki: Planejamento da Sprint (1pts)
 - Pesquisa: Política de Branch (1pts)
 - Wiki: Política de Branch (1pts)
-- Wiki: Arquitetura do Projeto (2pts)
-- Wiki: Regras de Negócio (1pts)
 - Instalação do Ambiente (1pts)
-- Pull do Ambiente - Gustavo (1pts)
-- Pull do Ambiente - Gabriel (1pts)
-- Pull do Ambiente - João (1pts)
-- Estudar a Gem 'Devise' (1pts)
-- Instalar o banco de dados (3pts)
-- Criar página inicial (1pts)
-- Feature: Registar aluno (2pts)
-- Feature: Login de usuário (3pts)
-- Feature: Logout de usuário (2pts)
+- Feature: Usuário administrador
+- Feature: Adicionar disciplinas
+- Feature: Selecionar entre registro de aluno e professor
