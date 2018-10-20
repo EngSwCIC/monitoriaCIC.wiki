@@ -23,10 +23,9 @@ Por fim, foram definidos os papeis de cada um dos membros para essa sprint.
 - Inicialmente deveriamos achar mais features para implementar na aplicação, porém algumas mudanças em relação ao login e ao banco de dados tiveram que ser feitas para conseguirmos rodas a aplicação e verificar o que iremos adicionar como novas features.
 
 ## 6. Backlog
-- Wiki: Planejamento da Sprint (1pts)
-- Pesquisa: Política de Branch (1pts)
-- Wiki: Política de Branch (1pts)
-- Instalação do Ambiente (1pts)
+- Wiki: Planejamento da Sprint 
+- Wiki: Política de Branch 
+- Instalação do Ambiente 
 - Feature: Usuário administrador
 - Feature: Adicionar disciplinas
 - Feature: Selecionar entre registro de aluno e professor
