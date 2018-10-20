@@ -31,3 +31,4 @@ Por fim, foram definidos os papeis de cada um dos membros para essa sprint.
 - Feature: Adicionar disciplinas
 - Feature: Selecionar entre registro de aluno e professor
 - Feature: Apagar professor
+- Feature: Pesquisar por monitoria
