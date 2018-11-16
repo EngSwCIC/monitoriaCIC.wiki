@@ -29,5 +29,5 @@ Por fim, foram definidos os papeis de cada um dos membros para essa sprint.
 - Feature: Professor Administrador - Bruno
 - Feature: Adicionar disciplinas
 - Feature: Selecionar entre registro de aluno e professor - Caio
-- Feature: Apagar professor
+- Feature: Apagar professor - Jean
 - Feature: Pesquisar por monitoria - Marcelo
