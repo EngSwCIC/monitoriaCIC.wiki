@@ -26,8 +26,8 @@ Por fim, foram definidos os papeis de cada um dos membros para essa sprint.
 - Wiki: Planejamento da Sprint 
 - Wiki: Política de Branch 
 - Instalação do Ambiente 
-- Feature: Usuário administrador
+- Feature: Professor Administrador - Bruno
 - Feature: Adicionar disciplinas
-- Feature: Selecionar entre registro de aluno e professor
+- Feature: Selecionar entre registro de aluno e professor - Caio
 - Feature: Apagar professor
-- Feature: Pesquisar por monitoria
+- Feature: Pesquisar por monitoria - Marcelo
