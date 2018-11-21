@@ -1,4 +1,4 @@
-# Sprint \#7
+# Sprint \#6
 ## 1. Resumo da Sprint
 - Número da Sprint: 6
 - Data de início: 7 de novembro de 2018
