@@ -26,4 +26,4 @@ Como a equipe tem tamanho muito reduzido, o pair-programming não deve ser imple
 - Feature: Selecionar entre registro de aluno e professor - Caio
 - Feature: Apagar professor - Jean
 - Feature: Pesquisar por monitoria - Marcelo
-- Feature: Como professor quero adicionar horário da disciplina - Jean
+- Feature: Como professor quero adicionar horário da disciplina/turma - Jean
