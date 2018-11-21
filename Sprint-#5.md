@@ -1,9 +1,9 @@
-# Sprint \#4
+# Sprint \#5
 ## 1. Resumo da Sprint
 - Número da Sprint: 4
 - Data de início: 18 de outubro de 2018
 - Data de conclusão: 25 de outubro de 2018
-- Pontos planejados: ??
+- Pontos planejados: 9
 
 ## 2. Papéis
 - Scrum master: @Caiofasolak
