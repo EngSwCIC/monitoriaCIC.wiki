@@ -2,7 +2,7 @@
 ## 1. Resumo da Sprint
 - Número da Sprint: 5
 - Data de início: 18 de outubro de 2018
-- Data de conclusão: 25 de outubro de 2018
+- Data de conclusão: 7 de novembro de 2018
 - Pontos planejados: 9
 
 ## 2. Papéis
