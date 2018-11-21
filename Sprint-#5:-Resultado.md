@@ -22,7 +22,7 @@ Além das _User Stories_ foram concluídas as seguintes atividades de estudo e d
 - Melhorar o planejamento das _sprints_;
 
 # 3. Gráficos
-Os gráficos gerados na _sprint_ \#4 estão disponibilizados abaixo. Neles é possível verificar o avanço alcançado durante a _sprint_ e a quantidade de atualizações no repositório que foram necessárias no processo.
+Os gráficos gerados na _sprint_ \#5 estão disponibilizados abaixo. Neles é possível verificar o avanço alcançado durante a _sprint_ e a quantidade de atualizações no repositório que foram necessárias no processo.
 
 ## 3.1. Burndown Chart
 ![Burndown-Chart](https://ibb.co/ngdX7A)
