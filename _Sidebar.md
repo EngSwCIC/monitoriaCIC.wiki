@@ -30,7 +30,7 @@
     
     2.4. Sprint \#5
 
-    - [Planejamento](https://github.com/EngSwCIC/monitoriaCIC/wiki/Sprint-%234)
+    - [Planejamento](https://github.com/EngSwCIC/monitoriaCIC/wiki/Sprint-%235)
 
     - [Resultado](https://github.com/EngSwCIC/monitoriaCIC/wiki/Sprint-%235:-Resultado)
 
