@@ -1,29 +1,28 @@
 # Sprint \#7
 ## 1. Resumo da Sprint
-- Número da Sprint: 6
-- Data de início: 7 de novembro de 2018
-- Data de conclusão: 21 de novembro de 2018
-- Pontos planejados: 18
+- Número da Sprint: 7
+- Data de início: 22 de novembro de 2018
+- Data de conclusão: 06 de dezembro de 2018
+- Pontos planejados: 06
 
 ## 2. Papéis
-- Scrum master: @Axelmar
-- Product Owner: @jeanrodriguesmagal
-- Dev Team: @Caiofasolak e @brunohrguedes
+- Scrum master: @jeanrodriguesmagal
+- Product Owner: @Caiofasolak
+- Dev Team: @Axelmar
 
 ## 3. Duplas de pareamento
 Como a equipe tem tamanho muito reduzido, o pair-programming não deve ser implementado.
 
 ## 4. Planejamento da Sprint
 
-- Após as dificuldades apresentadas pelo grupo nas sprints anteriores, o esforço para colocar em dia o que ficou faltando para a última sprint foi maior. Levando o grupo a se esforçar mais para esta sprint.
+- Após um bom planejamento para a ultima sprint e com os bons resultados seguiremos o mesmo padrão de _sprint_.
 
 ## 5. Mudanças
-- Devemos implementar as features que ficaram faltando para a ultima sprint e implementar novas features que devem ser encontradas ao longo da sprint.
+- Devemos implementar as features que ficaram faltando para a ultima sprint e proceguir com a refatoração do código, bem como buscar desenvolver mais testes e corrigir o que ainda não havia sido corrigido, e a criação da documentação via RDoc.
 
 ## 6. Backlog
-- Feature: Professor Administrador - Bruno/Caio
-- Feature: Verificar se o monitor é remunerado ou não - Caio
-- Feature: Selecionar entre registro de aluno e professor - Caio
-- Feature: Apagar professor - Jean
-- Feature: Pesquisar por monitoria - Marcelo
-- Feature: Como professor quero adicionar horário da disciplina/turma - Jean
+- Feature: Professor Administrador - Bruno (não pode ser implementada devido a desistencia de um integrante do grupo)
+- Feature: Eu como usuário quero recuperar minha senha.
+- Refatoração
+- Implementação de testes
+- Criação de documentação via RDoc
