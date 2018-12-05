@@ -42,6 +42,6 @@
     
     2.6. Strprint \#7
     
-    - [Planejamento](https://github.com/EngSwCIC/monitoriaCIC/wiki/Sprint-%236)
+    - [Planejamento](https://github.com/EngSwCIC/monitoriaCIC/wiki/Sprint-%236/_edit)
 
     - [Resultado](https://github.com/EngSwCIC/monitoriaCIC/wiki/Sprint-%236:-Resultado)
