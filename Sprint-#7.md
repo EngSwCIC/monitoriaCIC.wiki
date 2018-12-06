@@ -6,7 +6,7 @@
 - Pontos planejados: 06
 
 ## 2. Papéis
-- Scrum master: @jeanrodriguesmagal
+- Scrum master: @jrodriguesmagal
 - Product Owner: @Caiofasolak
 - Dev Team: @Axelmar
 
