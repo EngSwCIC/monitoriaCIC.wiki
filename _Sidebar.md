@@ -40,7 +40,7 @@
 
     - [Resultado](https://github.com/EngSwCIC/monitoriaCIC/wiki/Sprint-%236:-Resultado)
     
-    2.6. Strprint \#7
+    2.6. Sprint \#7
     
     - [Planejamento](https://github.com/EngSwCIC/monitoriaCIC/wiki/Sprint-%237)
 
