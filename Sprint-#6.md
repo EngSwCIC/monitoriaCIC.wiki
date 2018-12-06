@@ -7,7 +7,7 @@
 
 ## 2. Papéis
 - Scrum master: @Axelmar
-- Product Owner: @jrodriguesmagal
+- Product Owner: @jrodriguesmagal / Jean Magalhaes
 - Dev Team: @Caiofasolak @bruno
 
 ## 3. Duplas de pareamento
