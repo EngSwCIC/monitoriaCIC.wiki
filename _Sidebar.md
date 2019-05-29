@@ -50,6 +50,6 @@
 
     3.1. Sprint \#1
     
-    - [Planejamento](#)
+    - [Planejamento](https://github.com/EngSwCIC/monitoriaCIC/wiki/Sprint-%238)
 
     - [Resultado](#)
