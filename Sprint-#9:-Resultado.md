@@ -1,6 +1,9 @@
 # 1. Resumo da Sprint
 _User Stories_ entregues:
 
+- "Recuperação de senha de aluno"; (parcialmente)
+- "Poder verificar se o monitor é remunerado ou voluntário";
+- "Como professor do CIC, eu desejo me cadastar no sistema" (parcialmente);
 
 Além das _User Stories_ foram concluídas as seguintes atividades de estudo e documentação:
 - Fork: As branches antigas foram eliminadas no repositório do Fork;
