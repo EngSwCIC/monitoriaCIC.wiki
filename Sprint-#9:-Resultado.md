@@ -1,7 +1,7 @@
 # 1. Resumo da Sprint
 _User Stories_ entregues:
 
-- "Recuperação de senha de aluno"; (parcialmente)
+- "Recuperação de senha de aluno";
 - "Poder verificar se o monitor é remunerado ou voluntário";
 - "Como professor do CIC, eu desejo me cadastar no sistema" (parcialmente);
 
@@ -23,7 +23,7 @@ Além das _User Stories_ foram concluídas as seguintes atividades de estudo e d
 - Integração do grupo;
 
 ## 2.2. Pontos Negativos:
-- As issues, "Como professor do CIC, eu desejo me cadastar no sistema", e "Recuperação de senha" não puderam ser concluídas pois a e-mails não funcionam direito em ambientes de desenvolvimento.
+- As issues, "Como professor do CIC, eu desejo me cadastar no sistema", e "Recuperação de senha" não puderam ser concluídas totalmente pois o Mailer não funciona completamente em ambientes de desenvolvimento.
 - O Hudson não pode concluir a tempo sua issue por problemas de carga horária.
 - Houve um pequeno atraso na entrega, por conta de problemas com tempo em fim de semestre.
 
