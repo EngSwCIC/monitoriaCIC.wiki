@@ -7,10 +7,10 @@ Além das _User Stories_ foram concluídas as seguintes atividades de estudo e d
 - ZenHub: As issues concluidas foram movidas para o pipe de issues concluídas;
 - ZenHub: Algumas issues foram desmembradas em outras issues menores;
 - Os integrantes escolheram as _issues_ para trabalhar na próxima sprint:
-    - Célio Júnior: "Como admin, desejo importar lista de professores, a partir do site do CiC."
+    - Célio Júnior: "Como admin, desejo carregar as disciplinas do CiC e turmas de um semestre pelo Matrícula Web"
     - Hudson Alves: "Como aluno, quero visualizar o histórico de disciplinas."
     - Pedro Henrique: "Como professor do CIC, eu desejo me cadastar no sistema";
-    - Pedro Lucas: "Como admin, desejo carregar as disciplinas do CiC e turmas de um semestre pelo Matrícula Web".
+    - Pedro Lucas: "Como admin, desejo importar lista de professores, a partir do site do CiC.".
 
 # 2. Retrospectiva
 ## 2.1. Pontos Positivos:
