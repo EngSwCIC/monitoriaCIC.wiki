@@ -1,7 +1,7 @@
 # 1. Resumo da Sprint
 _User Stories_ entregues:
 - Pedro Lucas: "Como admin, desejo importar lista de professores, a partir do site do CiC.".
-- Pedro Henrique: "Como professor do CIC, eu desejo me cadastar no sistema";
+- Pedro Henrique: "Como professor do CIC, eu desejo me cadastar no sistema" (parte2:E-mail para o link de confirmação para o professor);
 
 Além das _User Stories_ foram concluídas as seguintes atividades de estudo e documentação:
 - Fork: As branches antigas foram eliminadas no repositório do Fork;
