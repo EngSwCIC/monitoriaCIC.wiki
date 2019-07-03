@@ -18,10 +18,11 @@ Não foi feito _pair programming_.
 Esta terceira sprint tinha por objetivo concluir as issues da sprint anterior que ainda não haviam sido concluídas, assim como estudar BDD + TDD usando a ferramenta Cucumber, juntamente com o RSpec.
 
 ## 5. Mudanças
-- Resolução da issue "Recuperação de senha de aluno";
-- Resolução da issue "Como aluno quero visualizar o histórico de disciplinas que fui monitor";
-- Resolução da issue "Poder verificar se o monitor é remunerado ou voluntário";
+- Resolução da issue "Como admin, desejo importar lista de professores, a partir do site do CiC.";
+- Resolução da issue "Como aluno, quero visualizar o histórico de disciplinas.";
+- Resolução da issue "Como admin, desejo carregar as disciplinas do CiC e turmas de um semestre pelo Matrícula Web";
 - Resolução da issue "Como professor do CIC, eu desejo me cadastar no sistema";
 
 ## 6. Backlog
 - Escolher as próximas _issues_.
+- Pensar a respeito de encontros presenciais.
