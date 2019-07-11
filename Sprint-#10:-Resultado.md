@@ -9,9 +9,11 @@ Além das _User Stories_ foram concluídas as seguintes atividades de estudo e d
 - ZenHub: Algumas issues foram desmembradas em outras issues menores;
 - Os integrantes escolheram as _issues_ para trabalhar na próxima sprint:
     - Célio Júnior: "Como admin, desejo carregar as disciplinas do CiC e turmas de um semestre pelo Matrícula Web"
+    - Célio Júnior: "Refatoração"
     - Hudson Alves: "Como aluno, quero visualizar o histórico de disciplinas."
-    - Pedro Henrique: "a decidir";
-    - Pedro Lucas: "a decidir";
+    - Hudson Alves: "Refatoração"
+    - Pedro Henrique: "Refatoração";
+    - Pedro Lucas: "Refatoração";
 
 # 2. Retrospectiva
 ## 2.1. Pontos Positivos:
