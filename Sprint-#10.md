@@ -1,6 +1,6 @@
 # Sprint \#10
 ## 1. Resumo da Sprint
-- Número da Sprint: 9;
+- Número da Sprint: 10;
 - Data de início: 15 de maio de 2019;
 - Data de conclusão: 31 de maio de 2019;
 - Pontos planejados: 10.
