@@ -32,6 +32,6 @@ Além das _User Stories_ foram concluídas as seguintes atividades de estudo e d
 Não elaboramos nenhum gráfico nesta sprint.
 
 # 4. Análise do Scrum Master
-Dessa vez atrasamos de verdade (5 dias). infelizmente o Scrum Master estava estudando pra prova de física então a ultima semana foi bem corrida. O planejamento de início para essa sprint também não foi dos melhores. Muitas dúvidas para serem tiradas adiaram o começo da sprint. 50% das issues dessa sprint (parte issues incompleta da sprint passada, parte issues novas) foram concluídas.
+Infelizmente o Scrum Master estava estudando pra prova de física então a ultima semana foi bem corrida. O planejamento de início para essa sprint também não foi dos melhores. Muitas dúvidas para serem tiradas adiaram o começo da sprint. 50% das issues dessa sprint (parte issues incompleta da sprint passada, parte issues novas) foram concluídas.
 
-Eu diria que essa foi a sprint mais desorganizada de todas, mas que apesar disso, está sendo feito um bom trabalho de implementação por parte dos membros da equipe. Os testes estão respondendo bem ao código produzido e isso é algo bom.
+Eu diria que essa foi a sprint mais desorganizada de todas, mas que apesar disso, está sendo feito um bom trabalho de implementação por parte dos membros da equipe. Os testes, individualmente, estão respondendo bem ao código produzido e isso é algo bom.
