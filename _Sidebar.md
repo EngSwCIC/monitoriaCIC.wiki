@@ -64,5 +64,7 @@
 
     - [Resultado](https://github.com/EngSwCIC/monitoriaCIC/wiki/Sprint-%2310:-Resultado)
 
-    3.4. Railroady
+    3.4. Railroady e outros
     - [Resultado](https://github.com/EngSwCIC/monitoriaCIC/wiki/Railroady)
+
+    - [Icaro eou Nicc](https://github.com/EngSwCIC/monitoriaCIC/wiki/Para-os-Monitores)
