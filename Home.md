@@ -19,3 +19,6 @@ No MonitoriaCIC os usuários podem:
 - Quem fez o papel de Scrum Master? E de Product Owner?
 - Quais funcionalidades foram desenvolvidas? Quem ficou responsável por cada uma?
 - Quais funcionalidades serão feitas na próxima sprint?
+
+## Formato do nome para as páginas da Wiki
+Utilizar `2019-2-grupo <número do grupo>-Sprint <número da sprint>`
