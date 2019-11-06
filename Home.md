@@ -14,3 +14,8 @@ No MonitoriaCIC os usuários podem:
 - Acompanhar sua inscrição para monitoria (User);
 - Cadastrar e remover seus dados bancários para monitoria remunerada (User);
 - Aceitar ou recusar alunos para serem monitores de uma turma (Professor);
+
+## Perguntas a serem respondidas a cada sprint:
+- Quem fez o papel de Scrum Master? E de Product Owner?
+- Quais funcionalidades foram desenvolvidas? Quem ficou responsável por cada uma?
+- Quais funcionalidades serão feitas na próxima sprint?
