@@ -21,4 +21,6 @@ No MonitoriaCIC os usuários podem:
 - Quais funcionalidades serão feitas na próxima sprint?
 
 ## Formato do nome para as páginas da Wiki
-Utilizar `2019-2-grupo <número do grupo>-Sprint <número da sprint>`
+Utilizar `2019-2-Grupo <número do grupo>-Sprint <número da sprint>`
+
+Por exemplo: `2019-2-Grupo 2-Sprint 3`
